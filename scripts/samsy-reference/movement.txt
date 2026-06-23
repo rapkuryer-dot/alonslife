@@ -1,0 +1,1 @@
+Mo.length()>0){Mo.normalize();const d=Math.atan2(Mo.x,-Mo.z);this.capsule.rotation.set(0,-d,0)}

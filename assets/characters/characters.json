@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "file": "Alien.gltf",
+    "name": "Alien"
+  },
+  {
+    "id": 2,
+    "file": "BaseCharacter.gltf",
+    "name": "BaseCharacter"
+  },
+  {
+    "id": 3,
+    "file": "Birb.gltf",
+    "name": "Birb"
+  },
+  {
+    "id": 4,
+    "file": "BlueSoldier_Female.gltf",
+    "name": "BlueSoldier Female"
+  },
+  {
+    "id": 5,
+    "file": "BlueSoldier_Male.gltf",
+    "name": "BlueSoldier Male"
+  },
+  {
+    "id": 6,
+    "file": "Cactoro.gltf",
+    "name": "Cactoro"
+  },
+  {
+    "id": 7,
+    "file": "Casual2_Female.gltf",
+    "name": "Casual2 Female"
+  },
+  {
+    "id": 8,
+    "file": "Casual2_Male.gltf",
+    "name": "Casual2 Male"
+  },
+  {
+    "id": 9,
+    "file": "Casual3_Female.gltf",
+    "name": "Casual3 Female"
+  },
+  {
+    "id": 10,
+    "file": "Casual3_Male.gltf",
+    "name": "Casual3 Male"
+  },
+  {
+    "id": 11,
+    "file": "Casual_Bald.gltf",
+    "name": "Casual Bald"
+  },
+  {
+    "id": 12,
+    "file": "Casual_Female.gltf",
+    "name": "Casual Female"
+  },
+  {
+    "id": 13,
+    "file": "Casual_Male.gltf",
+    "name": "Casual Male"
+  },
+  {
+    "id": 14,
+    "file": "Cat.gltf",
+    "name": "Cat"
+  },
+  {
+    "id": 15,
+    "file": "Chef_Female.gltf",
+    "name": "Chef Female"
+  },
+  {
+    "id": 16,
+    "file": "Chef_Hat.gltf",
+    "name": "Chef Hat"
+  },
+  {
+    "id": 17,
+    "file": "Chef_Male.gltf",
+    "name": "Chef Male"
+  },
+  {
+    "id": 18,
+    "file": "Chicken.gltf",
+    "name": "Chicken"
+  },
+  {
+    "id": 19,
+    "file": "Cow.gltf",
+    "name": "Cow"
+  },
+  {
+    "id": 20,
+    "file": "Cowboy_Female.gltf",
+    "name": "Cowboy Female"
+  },
+  {
+    "id": 21,
+    "file": "Cowboy_Hair.gltf",
+    "name": "Cowboy Hair"
+  },
+  {
+    "id": 22,
+    "file": "Cowboy_Male.gltf",
+    "name": "Cowboy Male"
+  },
+  {
+    "id": 23,
+    "file": "Doctor_Female_Old.gltf",
+    "name": "Doctor Female Old"
+  },
+  {
+    "id": 24,
+    "file": "Doctor_Female_Young.gltf",
+    "name": "Doctor Female Young"
+  },
+  {
+    "id": 25,
+    "file": "Doctor_Male_Old.gltf",
+    "name": "Doctor Male Old"
+  },
+  {
+    "id": 26,
+    "file": "Doctor_Male_Young.gltf",
+    "name": "Doctor Male Young"
+  },
+  {
+    "id": 27,
+    "file": "Dog.gltf",
+    "name": "Dog"
+  },
+  {
+    "id": 28,
+    "file": "Elf.gltf",
+    "name": "Elf"
+  },
+  {
+    "id": 29,
+    "file": "Fish.gltf",
+    "name": "Fish"
+  },
+  {
+    "id": 30,
+    "file": "Goblin_Female.gltf",
+    "name": "Goblin Female"
+  },
+  {
+    "id": 31,
+    "file": "Goblin_Male.gltf",
+    "name": "Goblin Male"
+  },
+  {
+    "id": 32,
+    "file": "GreenBlob.gltf",
+    "name": "GreenBlob"
+  },
+  {
+    "id": 33,
+    "file": "GreenSpikyBlob.gltf",
+    "name": "GreenSpikyBlob"
+  },
+  {
+    "id": 34,
+    "file": "Kimono_Female.gltf",
+    "name": "Kimono Female"
+  },
+  {
+    "id": 35,
+    "file": "Kimono_Male.gltf",
+    "name": "Kimono Male"
+  },
+  {
+    "id": 36,
+    "file": "Knight_Golden_Female.gltf",
+    "name": "Knight Golden Female"
+  },
+  {
+    "id": 37,
+    "file": "Knight_Golden_Male.gltf",
+    "name": "Knight Golden Male"
+  },
+  {
+    "id": 38,
+    "file": "Knight_Male.gltf",
+    "name": "Knight Male"
+  },
+  {
+    "id": 39,
+    "file": "Mushnub.gltf",
+    "name": "Mushnub"
+  },
+  {
+    "id": 40,
+    "file": "Mushnub_Evolved.gltf",
+    "name": "Mushnub Evolved"
+  },
+  {
+    "id": 41,
+    "file": "Ninja.gltf",
+    "name": "Ninja"
+  },
+  {
+    "id": 42,
+    "file": "Ninja_Female.gltf",
+    "name": "Ninja Female"
+  },
+  {
+    "id": 43,
+    "file": "Ninja_Male.gltf",
+    "name": "Ninja Male"
+  },
+  {
+    "id": 44,
+    "file": "Ninja_Male_Hair.gltf",
+    "name": "Ninja Male Hair"
+  },
+  {
+    "id": 45,
+    "file": "Ninja_Sand.gltf",
+    "name": "Ninja Sand"
+  },
+  {
+    "id": 46,
+    "file": "Ninja_Sand_Female.gltf",
+    "name": "Ninja Sand Female"
+  },
+  {
+    "id": 47,
+    "file": "OldClassy_Female.gltf",
+    "name": "OldClassy Female"
+  },
+  {
+    "id": 48,
+    "file": "OldClassy_Male.gltf",
+    "name": "OldClassy Male"
+  },
+  {
+    "id": 49,
+    "file": "Orc.gltf",
+    "name": "Orc"
+  },
+  {
+    "id": 50,
+    "file": "Pigeon.gltf",
+    "name": "Pigeon"
+  },
+  {
+    "id": 51,
+    "file": "PinkBlob.gltf",
+    "name": "PinkBlob"
+  },
+  {
+    "id": 52,
+    "file": "Pirate_Female.gltf",
+    "name": "Pirate Female"
+  },
+  {
+    "id": 53,
+    "file": "Pirate_Male.gltf",
+    "name": "Pirate Male"
+  },
+  {
+    "id": 54,
+    "file": "Pug.gltf",
+    "name": "Pug"
+  },
+  {
+    "id": 55,
+    "file": "Soldier_Female.gltf",
+    "name": "Soldier Female"
+  },
+  {
+    "id": 56,
+    "file": "Soldier_Male.gltf",
+    "name": "Soldier Male"
+  },
+  {
+    "id": 57,
+    "file": "Suit_Female.gltf",
+    "name": "Suit Female"
+  },
+  {
+    "id": 58,
+    "file": "Suit_Male.gltf",
+    "name": "Suit Male"
+  },
+  {
+    "id": 59,
+    "file": "VikingHelmet.gltf",
+    "name": "VikingHelmet"
+  },
+  {
+    "id": 60,
+    "file": "Viking_Female.gltf",
+    "name": "Viking Female"
+  },
+  {
+    "id": 61,
+    "file": "Viking_Male.gltf",
+    "name": "Viking Male"
+  },
+  {
+    "id": 62,
+    "file": "Witch.gltf",
+    "name": "Witch"
+  },
+  {
+    "id": 63,
+    "file": "Wizard.gltf",
+    "name": "Wizard"
+  },
+  {
+    "id": 64,
+    "file": "Worker_Female.gltf",
+    "name": "Worker Female"
+  },
+  {
+    "id": 65,
+    "file": "Worker_Male.gltf",
+    "name": "Worker Male"
+  },
+  {
+    "id": 66,
+    "file": "Yeti.gltf",
+    "name": "Yeti"
+  },
+  {
+    "id": 67,
+    "file": "Zombie_Female.gltf",
+    "name": "Zombie Female"
+  },
+  {
+    "id": 68,
+    "file": "Zombie_Male.gltf",
+    "name": "Zombie Male"
+  }
+]

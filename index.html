@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+
+         <meta charset="UTF-8">
+         <title>ALON'S LIFE</title>
+
+         <meta name="viewport" content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+         <!-- Force dark rendering in all browsers (prevents Safari/iOS color inversion/brightening) -->
+         <meta name="color-scheme" content="dark">
+         <meta name="theme-color" content="#000000">
+         <meta name="apple-mobile-web-app-capable" content="yes">
+         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+         <!-- Basic SEO Meta Tags -->
+         <meta name="description" content="ALON'S LIFE — a living 3D city. Walk, talk, explore.">
+         <meta name="author" content="ALON'S LIFE">
+         <meta name="keywords" content="AlonsLife, WebGPU, three.js, 3D, interactive">
+
+         <!-- Open Graph Meta Tags (Facebook) -->
+         <meta property="og:title" content="ALON'S LIFE">
+         <meta property="og:description" content="ALON'S LIFE — interactive 3D experience. WebGPU, three.js.">
+         <meta property="og:image" content="./textures/media.png">
+         <meta property="og:image:type" content="image/png">
+         <meta property="og:image:width" content="1200">
+         <meta property="og:image:height" content="628">
+         <meta property="og:image:alt" content="ALON'S LIFE">
+         <meta property="og:url" content="https://alonslife.org">
+         <meta property="og:type" content="website">
+         <meta property="og:site_name" content="ALON'S LIFE">
+         <meta property="og:locale" content="en_US">
+
+         <!-- Twitter Card Meta Tags -->
+         <meta name="twitter:card" content="summary_large_image">
+         <meta name="twitter:title" content="ALON'S LIFE">
+         <meta name="twitter:description" content="ALON'S LIFE — interactive 3D experience. WebGPU, three.js.">
+         <meta name="twitter:image" content="./textures/media.png">
+         <meta name="twitter:image:alt" content="ALON'S LIFE">
+         <meta name="twitter:creator" content="@Alonslife">
+         <meta name="twitter:site" content="@Alonslife">
+
+         <!-- Additional Meta Tags -->
+         <meta name="theme-color" content="#000000">
+         <meta name="msapplication-TileColor" content="#000000">
+         <meta name="apple-mobile-web-app-capable" content="yes">
+         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+         <!-- Canonical URL -->
+         <link rel="canonical" href="https://alonslife.org">
+
+         <!-- Favicon -->
+         <link rel="icon" type="image/x-icon" href="./favicons/favicon.ico">
+
+        <link rel="stylesheet" href="https://use.typekit.net/twe8lcf.css">
+
+
+     <!-- Three.js importmap — must be before all module scripts -->
+     <script type="importmap">
+     {
+       "imports": {
+         "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+         "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+       }
+     }
+     </script>
+
+     <script type="module" crossorigin src="./assets/js/main-ITpbzWAg.js?v=alon-city-bright4"></script>
+     <link rel="stylesheet" crossorigin href="./assets/css/main-rb3R8F1q.css">
+     <link rel="stylesheet" href="./assets/css/override.css">
+   </head>
+
+    <body>
+
+       <div id="preloader"></div>
+
+       <div id="boot-screen">
+         <p class="boot-title">ALON'S LIFE</p>
+         <p class="boot-subtitle">Enter the city</p>
+       </div>
+
+       <div id="app"></div>
+
+       <div id="works-data-panel"></div>
+
+       <script>
+       (function() {
+        var WORKS_DATA = [
+          { title: "ALON'S LIFE", subtitle: "A living 3D city built around Alon", tags: "[ WebGL / VRM / Multiplayer / On-chain ]", desc: "Walk the streets · meet others · experience the world of Alon on-chain" },
+          { title: "ONLINE GAME", subtitle: "Multiplayer directly in your browser", tags: "[ Real-time / WebSockets / PartyKit ]", desc: "Play with others · no install required · jump in right now" },
+          { title: "ROOMS", subtitle: "Up to 20 players in one room", tags: "[ Multiplayer / Rooms / Sync ]", desc: "One shared room · up to 20 players · live in the same world together" },
+          { title: "PC CONTROLS", subtitle: "Keyboard & mouse support", tags: "[ WASD / Camera / Jump / Sprint ]", desc: "WASD to move · Shift to sprint · Space to jump · mouse to look around" },
+          { title: "MOBILE CONTROLS", subtitle: "Joystick & touch buttons", tags: "[ Touch / Joystick / Jump ]", desc: "Left side for movement · right side to jump · fully mobile-friendly" },
+          { title: "EXPLORE THE CITY", subtitle: "Streets, screens & NPCs", tags: "[ Explore / NPC / Dialog ]", desc: "Wander the streets · listen to ambient sounds · press F to interact" },
+          { title: "YOUR AVATAR", subtitle: "VRM character in full 3D", tags: "[ VRM / Avatar / Animation ]", desc: "Run · jump · express emotions · leave a ghost trail behind you" },
+          { title: "MUSIC & SOUND", subtitle: "FISHER — Losing It", tags: "[ Audio / Ambient / Toggle ]", desc: "Toggle the music on · immerse yourself in the neon-lit atmosphere" },
+          { title: "TECHNOLOGY", subtitle: "Three.js · WebGL · Grok 4", tags: "[ Three.js / WebGL / VRM / PartyKit ]", desc: "Modern stack · runs in the browser · zero plugins required" },
+          { title: "COMMUNITY", subtitle: "Alon · On-chain · Dev", tags: "[ Community / Social / Updates ]", desc: "Follow updates · come back to the city · be part of something new" }
+        ];
+
+         var panel = document.getElementById('works-data-panel');
+         var currentIdx = -1;
+
+         function renderPanel(idx) {
+           if (idx < 0 || idx >= WORKS_DATA.length) return;
+           var d = WORKS_DATA[idx];
+           panel.innerHTML =
+             '<p class="wdp-title">' + d.title + '</p>' +
+             '<p class="wdp-subtitle">' + d.subtitle + '</p>' +
+             '<p class="wdp-tags">' + d.tags + '</p>' +
+             '<p class="wdp-desc">' + d.desc + '</p>';
+           // Re-trigger entrance animation on each item change
+           panel.classList.remove('visible');
+           void panel.offsetWidth; // force reflow
+           panel.classList.add('visible');
+         }
+
+         function isWorksRoute() {
+           var p = window.location.pathname;
+           return p === '/works' || p === '/works/';
+         }
+
+         function updateVisibility() {
+           if (isWorksRoute()) {
+             panel.classList.add('visible');
+           } else {
+             panel.classList.remove('visible');
+           }
+         }
+
+         function onSelectionChange() {
+           var selected = document.querySelector('.bar-wrapper.selected h3');
+           if (!selected) return;
+           var numEl = selected.querySelector('span.regular');
+           if (!numEl) return;
+           var num = parseInt(numEl.textContent.trim());
+           if (isNaN(num)) return;
+           var idx = num - 1;
+           if (idx !== currentIdx) {
+             currentIdx = idx;
+             renderPanel(idx);
+           }
+         }
+
+         var mutObs = new MutationObserver(function(mutations) {
+           for (var i = 0; i < mutations.length; i++) {
+             var t = mutations[i].target;
+             if (t.classList && t.classList.contains('bar-wrapper')) {
+               onSelectionChange();
+               break;
+             }
+           }
+         });
+
+         function startObserver() {
+           mutObs.disconnect();
+           var container = document.querySelector('.works-bottom-container') || document.body;
+           mutObs.observe(container, { attributes: true, subtree: true, attributeFilter: ['class'] });
+           onSelectionChange();
+         }
+
+         var domObs = new MutationObserver(function() {
+           updateVisibility();
+           if (isWorksRoute()) {
+             var c = document.querySelector('.works-bottom-container');
+             if (c) { startObserver(); domObs.disconnect(); }
+           }
+         });
+         domObs.observe(document.body, { childList: true, subtree: true });
+
+         var origPush = history.pushState.bind(history);
+         history.pushState = function() {
+           origPush.apply(history, arguments);
+           updateVisibility();
+           if (isWorksRoute()) setTimeout(startObserver, 100);
+         };
+         window.addEventListener('popstate', function() {
+           updateVisibility();
+           if (isWorksRoute()) setTimeout(startObserver, 100);
+         });
+
+       updateVisibility();
+        if (isWorksRoute()) renderPanel(0);
+      })();
+      </script>
+
+      <script>
+      (function() {
+        var KEY_MAP = {
+          'KeyW': { sel: '.left-tutorial .top', cls: 'key-pressed' },
+          'ArrowUp': { sel: '.left-tutorial .top', cls: 'key-pressed' },
+          'KeyA': { sel: '.left-tutorial .left', cls: 'key-pressed' },
+          'ArrowLeft': { sel: '.left-tutorial .left', cls: 'key-pressed' },
+          'KeyS': { sel: '.left-tutorial .bottom', cls: 'key-pressed' },
+          'ArrowDown': { sel: '.left-tutorial .bottom', cls: 'key-pressed' },
+          'KeyD': { sel: '.left-tutorial .right', cls: 'key-pressed' },
+          'ArrowRight': { sel: '.left-tutorial .right', cls: 'key-pressed' },
+          'Space': { sel: '.left-tutorial .square-container', cls: 'space-pressed' }
+        };
+
+        function bounce(el) {
+          if (!el) return;
+          el.classList.remove('key-pressed', 'space-pressed');
+          void el.offsetWidth;
+          var info = null;
+          for (var k in KEY_MAP) {
+            if (el === document.querySelector(KEY_MAP[k].sel)) {
+              info = KEY_MAP[k];
+              break;
+            }
+          }
+          if (info) el.classList.add(info.cls);
+          else el.classList.add('key-pressed');
+        }
+
+        document.addEventListener('keydown', function(e) {
+          var info = KEY_MAP[e.code];
+          if (!info) return;
+          var el = document.querySelector(info.sel);
+          if (!el) return;
+          el.classList.remove('key-pressed', 'space-pressed');
+          void el.offsetWidth;
+          el.classList.add(info.cls);
+        });
+
+        document.addEventListener('keyup', function(e) {
+          var info = KEY_MAP[e.code];
+          if (!info) return;
+          var el = document.querySelector(info.sel);
+          if (el) {
+            el.classList.remove('key-pressed', 'space-pressed');
+          }
+        });
+      })();
+      </script>
+
+      <!-- Character overlay (Three.js gltf NPCs + player models) -->
+      <script type="module" src="/assets/js/character-manager.js"></script>
+
+      <!-- P2E Client: auth, multiplayer, chat -->
+      <script src="/assets/js/p2e-client.js" defer></script>
+
+    </body>
+</html>

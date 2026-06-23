@@ -1,0 +1,21 @@
+{
+  "name": "alonlife",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "nodemon --watch server.mjs server.mjs",
+    "check-page": "node scripts/check-page.mjs",
+    "check-page:install": "npx playwright install chromium",
+    "extract-samsy": "node scripts/extract-samsy.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.61.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "socket.io": "^4.8.3"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "alonlife",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", ".", "--listen", "5555", "--no-clipboard", "--single"],
+      "port": 5555
+    }
+  ]
+}

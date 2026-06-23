@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dd if=/Users/ilakalasnikov/Desktop/alonlife/assets/js/main-ITpbzWAg.js bs=1 skip=821200 count=200)",
+      "Bash(dd if=/Users/ilakalasnikov/Desktop/alonlife/assets/js/main-ITpbzWAg.js bs=1 skip=3800000 count=3000)",
+      "Bash(dd if=/Users/ilakalasnikov/Desktop/alonlife/assets/js/main-ITpbzWAg.js bs=1 skip=3800000 count=5000)",
+      "Bash(grep -o '.\\\\{0\\\\}works-container.\\\\{0,200\\\\}\\\\|.\\\\{0\\\\}works-bottom.\\\\{0,200\\\\}\\\\|.\\\\{0\\\\}bar-container.\\\\{0,200\\\\}' /Users/ilakalasnikov/Desktop/alonlife/assets/css/main-rb3R8F1q.css)",
+      "Bash(ffmpeg -i \"/Users/ilakalasnikov/Desktop/Losing It - FISHER.m4a\" -codec:a libmp3lame -q:a 2 \"/Users/ilakalasnikov/Desktop/alonlife/sound/losingit.mp3\" -y)",
+      "Bash(ffprobe -v quiet -print_format json -show_format /Users/ilakalasnikov/Desktop/alonlife/sound/losingit.mp3)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(d['format']['duration'], 'seconds,', d['format']['size'], 'bytes'\\)\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(lsof -ti:5555)",
+      "Bash(xargs kill -9)",
+      "Bash(grep -o 'const n=this.player.rotationY[^;]*;.\\\\{0,60\\\\}' assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o 't.material.name.includes\\(\"FACE\"\\)[^;]\\\\{0,80\\\\}' assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o 'serviceWorker[^;]\\\\{0,60\\\\}' assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o 'addEvents\\(\\){[^}]\\\\{0,200\\\\}' assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o 'kl=[a-zA-Z0-9_.\\(\\)]\\\\{0,40\\\\}' assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o '\"keydown\",function[^}]\\\\{0,120\\\\}' assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o 'emit\\([A-Za-z0-9_.]*KEY_DOWN[^\\)]*\\)\\\\|KEY_DOWN[,:][^,;]\\\\{0,30\\\\}' assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o 'R0.IDLE[^;]\\\\{0,80\\\\}' assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o 'const eA=\\(r,e,t\\)=>{.\\\\{0,520\\\\}' assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o 'manualMovement=[!a-z0-9]*\\\\|setManualMovement[^}]\\\\{0,80\\\\}\\\\|manualMovementDirection[=.][^;]\\\\{0,60\\\\}' assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o 'activate\\(\\){[^}]\\\\{0,160\\\\}' assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o 'addEvents\\(\\){this.updateEvent==null[^}]\\\\{0,200\\\\}' assets/js/main-ITpbzWAg.js)",
+      "WebFetch(domain:samsy.ninja)",
+      "Bash(curl -s -A \"Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36\" https://samsy.ninja/)",
+      "Read(//private/tmp/**)",
+      "Bash(curl -s -A \"Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36\" \"https://samsy.ninja/assets/js/main-ITpbzWAg.js\" -o samsy_main.js)",
+      "Bash(grep -o 'gpu:!0,plugins:\\\\[QM,eA\\\\][^}]*traverse\\(t=>{[^;]*facemesh[^}]*}\\)' samsy_main.js)",
+      "Bash(grep -o 'gpu:!0,plugins:\\\\[QM,eA\\\\][^}]*traverse\\(t=>{[^;]*facemesh[^}]*}\\)' /Users/ilakalasnikov/Desktop/alonlife/assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o 'const eA=\\(r,e,t\\)=>{.\\\\{0,560\\\\}' samsy_main.js)",
+      "Bash(grep -o 'const eA=\\(r,e,t\\)=>{.\\\\{0,560\\\\}' /Users/ilakalasnikov/Desktop/alonlife/assets/js/main-ITpbzWAg.js)",
+      "Bash(python3 -)",
+      "Bash(grep -o 'c1=[A-Za-z0-9_]*\\\\|class c1\\\\|,c1=class[^{]*{[^}]\\\\{0,80\\\\}' samsy_main.js)",
+      "Bash(node --check assets/js/main-ITpbzWAg.js)",
+      "Bash(grep -o '{name:\"DOCS\",path:\"/about\"}' assets/js/main-ITpbzWAg.js)"
+    ]
+  }
+}
